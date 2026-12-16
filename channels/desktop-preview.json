@@ -1,15 +1,15 @@
 {
   "Schema": 1,
-  "Version": "0.36.1",
+  "Version": "0.37.0",
   "Channel": "desktop-preview",
   "Portable": {
-    "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/v0.36.1/Yingmu-0.36.1-preview-windows-x64-portable.zip",
-    "Sha256": "4014781d4931e8766a6db60f767c4a59c8e09ad416d1526148880bc7a479d4fa",
-    "Bytes": 174475962
+    "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/v0.37.0/Yingmu-0.37.0-preview-windows-x64-portable.zip",
+    "Sha256": "dfbc821b3dbc58b2f80e82696f5d1b937169ea17154a4dc729b885a065435515",
+    "Bytes": 175100942
   },
   "Slim": {
-    "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/v0.36.1/Yingmu-0.36.1-preview-windows-x64-slim.zip",
-    "Sha256": "e729a0c4f3a4711c060145acd51212637aceba4b27df65afc38745a556a3a029",
-    "Bytes": 100822005
+    "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/v0.37.0/Yingmu-0.37.0-preview-windows-x64-slim.zip",
+    "Sha256": "93fcd52316ee9843f460092142a56fe8875e81dd654e1479f69068c5588979a8",
+    "Bytes": 101446985
   }
 }
