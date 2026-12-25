@@ -2,6 +2,33 @@
   "Schema": 1,
   "Packs": [
     {
+      "Id": "jade-bridge",
+      "Name": "櫻渡晨霧",
+      "Version": "1.0.0",
+      "Description": "晨霧穿過朱橋，櫻花隨風，飛鳥掠過遠山。 雪伏特〈日常散步〉約 2 分 02 秒，配樂與畫面獨立循環。",
+      "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/wallpapers-snowshift-v1/jade-bridge-1.0.0.yingmu.zip",
+      "Bytes": 51610872,
+      "Sha256": "498de73b276fc6db36b8055697694a9f6020c26713844eafe517e55385e6bb5e"
+    },
+    {
+      "Id": "ember-pavilion",
+      "Name": "楓亭落照",
+      "Version": "1.0.0",
+      "Description": "斜陽落在水亭旁，紅楓輕搖，燈火映著水波。 雪伏特〈小小感動〉約 2 分 50 秒，配樂與畫面獨立循環。",
+      "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/wallpapers-snowshift-v1/ember-pavilion-1.0.0.yingmu.zip",
+      "Bytes": 52183522,
+      "Sha256": "ae019e7faa61113c2a73f20366dae635cd8f664d47968ae9521eb9661a70ebf5"
+    },
+    {
+      "Id": "snow-beacon",
+      "Name": "雪汐燈塔",
+      "Version": "1.0.0",
+      "Description": "月下的孤島飄著細雪，燈塔掃過海面，屋頂升起炊煙。 雪伏特〈下次見〉約 2 分 57 秒，配樂與畫面獨立循環。",
+      "Url": "https://github.com/Aizen0721/yingmu-downloads/releases/download/wallpapers-snowshift-v1/snow-beacon-1.0.0.yingmu.zip",
+      "Bytes": 52580246,
+      "Sha256": "b64b9ba252dcd0f09a85b65adb0a6257b7ebda3802f7642c404c279b32ac3620"
+    },
+    {
       "Id": "harbor-first-light",
       "Version": "1.0.0",
       "Name": "港口晨光",
